@@ -1,0 +1,9 @@
+{
+  "platforms": ["android"],
+  "android": {
+    "modules": [
+      "com.smartroadside.modules.RoadsideDiagnosticsModule",
+      "com.smartroadside.modules.ActiveJobKeepAliveModule"
+    ]
+  }
+}

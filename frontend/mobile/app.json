@@ -1,0 +1,61 @@
+{
+  "expo": {
+    "name": "Smart Roadside Mechanic",
+    "slug": "smart-roadside-mechanic",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "smartroadsidemechanic",
+    "icon": "./src/assets/icon.png",
+    "android": {
+      "package": "com.smartroadside.mechanic",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/adaptive-icon.png",
+        "backgroundColor": "#1D4ED8"
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_NETWORK_STATE",
+        "INTERNET",
+        "POST_NOTIFICATIONS",
+        "FOREGROUND_SERVICE",
+        "FOREGROUND_SERVICE_LOCATION"
+      ]
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-sqlite",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./src/assets/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#1D4ED8"
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow Smart Roadside Mechanic to detect your breakdown location and find nearby mechanics."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#1D4ED8"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Smart Roadside Mechanic to attach vehicle, breakdown, and verification photos.",
+          "cameraPermission": "Allow Smart Roadside Mechanic to take photos of vehicle breakdowns and completed repairs."
+        }
+      ],
+      "expo-dev-client"
+    ]
+  }
+}
